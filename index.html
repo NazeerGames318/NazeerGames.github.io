@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Nazeer Games - discover and download games from authorised sources.">
-<meta name="google-site-verification" content="gqPEfCGKtmkmEH0pTOXzBCM76WotrEmQ0mIuBb4wEYA" />
+<meta name="google-site-verification" content="gqPEfCGKtmkmEH0pTOXzBCM76WotrEmQ0mIuBb4wEYA">
 <title>Nazeer Games — Discover Your Next Game</title>
 <style>
 :root{--bg:#f5f7fb;--surface:#fff;--ink:#172033;--muted:#68738a;--line:#e5eaf2;--brand:#5b55e7;--brand2:#827cf5;--soft:#eeedff;--shadow:0 10px 30px rgba(24,35,66,.07)}
@@ -60,30 +59,30 @@ footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justif
   <div class="hero-art" aria-label="Game controller illustration">🎮<span>YOUR NEXT ADVENTURE STARTS HERE</span></div>
 </div></section>
 <main class="wrap" id="games">
-  <div class="section-head"><div><div class="eyebrow">Game library</div><h2>Explore games</h2></div><span class="muted" id="count">0 game listings</span></div>
+  <div class="section-head"><div><div class="eyebrow">Game library</div><h2>Explore games</h2></div><span class="muted" id="count">1 game listing</span></div>
   <div class="categories" id="categories">
     <button class="chip active" data-cat="All">All Games</button><button class="chip" data-cat="Android">Android</button><button class="chip" data-cat="Football">Football</button><button class="chip" data-cat="Racing">Racing</button><button class="chip" data-cat="Action">Action</button><button class="chip" data-cat="Puzzle">Puzzle</button><button class="chip" data-cat="PC">PC</button>
   </div>
   <div class="grid" id="gameGrid">
-  </div>
-  <div class="empty" id="empty" style="display:block">Babu game tukuna. Ka bude Admin Panel domin saka game naka.</div>
+  <article class="card" data-name="fifa 16 mode fc 27 offline football android nazeer games" data-cat="Football Android" data-detail-image="https://www.google.com/search?q=Fifa+16+mod+fc+27&amp;sca_esv=f6a9eb4a6e7c3ca8&amp;biw=360&amp;bih=680&amp;tbm=isch&amp;sxsrf=AKL5yDiwYG9Jf0PHc4-yzk630MhS0wjaxA:1796310339302&amp;source=lnms&amp;sa=X&amp;ved=2ahUKEwj2pLi9wbeYAxVLU0EAHfpoNXEQ_AUoAnoECAUQBg&amp;biw=360&amp;bih=680#" data-downloads="[{&quot;name&quot;:&quot;Apk Download&quot;,&quot;url&quot;:&quot;https://modsfire.com/3R9g3Ocf9FluE46&quot;},{&quot;name&quot;:&quot;OBB file&quot;,&quot;url&quot;:&quot;https://mprogaming.com/fifa-16-mobile-mod-fc-27-new-apk-64bit-and-commentary-call-names/&quot;},{&quot;name&quot;:&quot;Data Pack&quot;,&quot;url&quot;:&quot;https://www.mediafire.com/file/etvqu3l9aboser7/FULL+DATA+V12+PART+1+NEW+UPDATE.zip/file?action=check&quot;}]"><div class="cover" style="background:#e9eaf3"><img src="https://www.google.com/search?q=Fifa+16+mod+fc+27&amp;sca_esv=f6a9eb4a6e7c3ca8&amp;biw=360&amp;bih=680&amp;tbm=isch&amp;sxsrf=AKL5yDiwYG9Jf0PHc4-yzk630MhS0wjaxA:1796310339302&amp;source=lnms&amp;sa=X&amp;ved=2ahUKEwj2pLi9wbeYAxVLU0EAHfpoNXEQ_AUoAnoECAUQBg&amp;biw=360&amp;bih=680#" alt="FIFA 16 MODE FC 27 OFFLINE" style="width:100%;height:145px;object-fit:cover"></div><div class="card-body"><h3>FIFA 16 MODE FC 27 OFFLINE</h3><div class="meta"><span>Android</span><span>•</span><span>Football</span><span>•</span><span>Nazeer Games</span></div><p class="desc">Download original Fifa 16 mode Fc 27 offline</p><div class="card-bottom"><span class="tag">Football</span><span class="download">View details ↗</span></div></div></article></div>
+  <div class="empty" id="empty" style="display: none;">Babu game tukuna. Ka bude Admin Panel domin saka game naka.</div>
   <section class="admin-panel" id="adminPanel" aria-label="Admin panel">
     <div class="eyebrow">Owner tools</div><h2>Admin Panel — Add a Game</h2>
     <p class="admin-help">Cika bayanan game da sunaye da URLs na download guda uku, danna “Add to preview”, sannan “Download updated index.html”. Dole ne ka sake loda sabon index.html zuwa GitHub domin canjin ya bayyana ga kowa.</p>
     <form id="adminForm" class="admin-form">
-      <label>Game name *<input id="gameName" required maxlength="70" placeholder="Misali: Dream League Soccer"></label>
+      <label>Game name *<input id="gameName" required="" maxlength="70" placeholder="Misali: Dream League Soccer"></label>
       <label>Platform *<select id="gamePlatform"><option>Android</option><option>PC</option><option>iPhone</option><option>Web</option></select></label>
       <label>Category *<select id="gameCategory"><option>Football</option><option>Action</option><option>Racing</option><option>Puzzle</option><option>Adventure</option><option>Sports</option><option>Strategy</option><option>Other</option></select></label>
       <label>Publisher<input id="gamePublisher" maxlength="60" placeholder="Misali: KONAMI"></label>
       <label class="wide">Image URL (optional)<input id="gameImage" type="url" placeholder="https://... hoton game"></label>
-      <label class="wide">Short description *<textarea id="gameDescription" required maxlength="240" placeholder="Rubuta dan bayanin game..."></textarea></label>
-      <label class="wide">Download 1 — Sunan file/APK *<input id="gameFile1" required maxlength="100" placeholder="Misali: PES 2026 APK"></label>
-      <label class="wide">Download 1 — URL *<input id="gameLink1" type="url" required placeholder="https://... "></label>
-      <label class="wide">Download 2 — Sunan file/APK<input id="gameFile2" required maxlength="100" placeholder="Misali: PES 2026 OBB"></label>
-      <label class="wide">Download 2 — URL<input id="gameLink2" type="url" required placeholder="https://... "></label>
-      <label class="wide">Download 3 — Sunan file/APK<input id="gameFile3" required maxlength="100" placeholder="Misali: PES 2026 Data File"></label>
-      <label class="wide">Download 3 — URL<input id="gameLink3" type="url" required placeholder="https://... "></label>
-      <div class="wide"><label><input id="gameAuthorised" type="checkbox" required style="width:auto;margin-right:7px">Na tabbatar wannan official link ne ko ina da izinin rarraba fayil ɗin.</label></div>
+      <label class="wide">Short description *<textarea id="gameDescription" required="" maxlength="240" placeholder="Rubuta dan bayanin game..."></textarea></label>
+      <label class="wide">Download 1 — Sunan file/APK *<input id="gameFile1" required="" maxlength="100" placeholder="Misali: PES 2026 APK"></label>
+      <label class="wide">Download 1 — URL *<input id="gameLink1" type="url" required="" placeholder="https://... "></label>
+      <label class="wide">Download 2 — Sunan file/APK<input id="gameFile2" required="" maxlength="100" placeholder="Misali: PES 2026 OBB"></label>
+      <label class="wide">Download 2 — URL<input id="gameLink2" type="url" required="" placeholder="https://... "></label>
+      <label class="wide">Download 3 — Sunan file/APK<input id="gameFile3" required="" maxlength="100" placeholder="Misali: PES 2026 Data File"></label>
+      <label class="wide">Download 3 — URL<input id="gameLink3" type="url" required="" placeholder="https://... "></label>
+      <div class="wide"><label><input id="gameAuthorised" type="checkbox" required="" style="width:auto;margin-right:7px">Na tabbatar wannan official link ne ko ina da izinin rarraba fayil ɗin.</label></div>
     </form>
     <div class="admin-actions"><button class="btn" type="button" onclick="addGameToPreview()">Add to preview</button><button class="admin-toggle" type="button" onclick="downloadUpdatedSite()">Download updated index.html</button><button class="admin-toggle" type="button" onclick="document.getElementById('adminPanel').classList.remove('open')">Close</button></div>
     <div class="admin-status" id="adminStatus" aria-live="polite"></div>
@@ -95,7 +94,7 @@ footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justif
 <div class="detail-backdrop" id="gameDetail" role="dialog" aria-modal="true" aria-labelledby="detailName" onclick="if(event.target===this)closeGameDetails()">
   <article class="detail-box"><button class="detail-close" type="button" aria-label="Close" onclick="closeGameDetails()">×</button><div class="detail-cover" id="detailCover">🎮</div><div class="detail-content"><div class="eyebrow">Game details</div><h2 id="detailName"></h2><div class="meta" id="detailMeta"></div><p id="detailDescription"></p><div class="detail-actions" id="detailActions"></div></div></article>
 </div>
-<footer><div class="wrap foot"><div><strong>🎮 Nazeer Games</strong><br><small>Discover games. Play responsibly.</small><br><button class="admin-toggle" type="button" onclick="toggleAdmin()" style="margin-top:12px">Open Admin Panel</button></div><small>© <span id="year"></span> Nazeer Games. All rights reserved.</small></div></footer>
+<footer><div class="wrap foot"><div><strong>🎮 Nazeer Games</strong><br><small>Discover games. Play responsibly.</small><br><button class="admin-toggle" type="button" onclick="toggleAdmin()" style="margin-top:12px">Open Admin Panel</button></div><small>© <span id="year">2026</span> Nazeer Games. All rights reserved.</small></div></footer>
 <script>
 let activeCategory='All';
 const cards=[...document.querySelectorAll('.card')];
