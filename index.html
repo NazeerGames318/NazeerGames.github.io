@@ -40,7 +40,7 @@ h2{font-size:25px;letter-spacing:-.7px;margin:0}.muted{color:var(--muted)}
 .admin-panel{display:none;margin:28px 0;padding:20px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.admin-panel.open{display:block}.admin-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.admin-form label{display:block;font-size:13px;font-weight:700;color:var(--muted)}.admin-form input,.admin-form textarea,.admin-form select{width:100%;margin-top:5px;padding:11px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}.admin-form textarea{min-height:82px;resize:vertical}.admin-form .wide{grid-column:1/-1}.admin-help{font-size:13px;color:var(--muted);margin:8px 0 15px}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.admin-status{font-size:13px;margin-top:12px;color:#147a55}.admin-toggle{background:#fff;color:var(--brand);border:1px solid #d8d5ff;border-radius:11px;padding:10px 13px;font-weight:750;cursor:pointer}.notice{margin:26px 0;padding:16px 18px;border:1px solid #e5defd;background:#faf9ff;border-radius:14px;color:#5d5878;font-size:13px}
 .empty{display:none;padding:35px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:16px}
 .cover{cursor:pointer}.cover:focus{outline:3px solid var(--brand);outline-offset:-3px}
-.detail-backdrop{display:none;position:fixed;inset:0;background:rgba(12,18,35,.72);z-index:30;padding:18px;overflow:auto;align-items:center;justify-content:center}.detail-backdrop.open{display:flex}.detail-box{position:relative;background:#fff;width:min(100%,650px);border-radius:20px;overflow:hidden;box-shadow:0 20px 70px rgba(0,0,0,.25)}.detail-cover{height:260px;background:#ecebff;display:grid;place-items:center;color:#625be8;font-size:76px}.detail-cover img{width:100%;height:100%;object-fit:cover}.detail-content{padding:22px}.detail-content h2{margin:5px 0 8px}.detail-content p{color:var(--muted)}.detail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.detail-close{position:absolute;right:12px;top:12px;border:0;border-radius:50%;width:40px;height:40px;background:#fff;color:#172033;font-size:24px;cursor:pointer;box-shadow:0 2px 12px #0002}.detail-download{display:inline-block;background:var(--brand);color:#fff;padding:12px 18px;border-radius:11px;font-weight:800}.detail-unavailable{color:#9a4b25;font-size:13px}
+.detail-page{display:none;max-width:900px;margin:30px auto 70px;padding:0 18px}.detail-page.open{display:block}.detail-page-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}.detail-page-image{width:100%;height:min(55vw,390px);min-height:210px;object-fit:cover;background:#eeedff;display:grid;place-items:center;font-size:80px}.detail-page-body{padding:24px}.download-item{border:1px solid var(--line);border-radius:14px;padding:15px;margin:12px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.download-file-name{font-weight:800}.download-file-type{font-size:12px;color:var(--muted)}.detail-backdrop{display:none;position:fixed;inset:0;background:rgba(12,18,35,.72);z-index:30;padding:18px;overflow:auto;align-items:center;justify-content:center}.detail-backdrop.open{display:flex}.detail-box{position:relative;background:#fff;width:min(100%,650px);border-radius:20px;overflow:hidden;box-shadow:0 20px 70px rgba(0,0,0,.25)}.detail-cover{height:260px;background:#ecebff;display:grid;place-items:center;color:#625be8;font-size:76px}.detail-cover img{width:100%;height:100%;object-fit:cover}.detail-content{padding:22px}.detail-content h2{margin:5px 0 8px}.detail-content p{color:var(--muted)}.detail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.detail-close{position:absolute;right:12px;top:12px;border:0;border-radius:50%;width:40px;height:40px;background:#fff;color:#172033;font-size:24px;cursor:pointer;box-shadow:0 2px 12px #0002}.detail-download{display:inline-block;background:var(--brand);color:#fff;padding:12px 18px;border-radius:11px;font-weight:800}.detail-unavailable{color:#9a4b25;font-size:13px}
 footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#aeb7cf}
 @media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:150px;font-size:55px}.grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
 @media(max-width:520px){.admin-form{grid-template-columns:1fr}.admin-form .wide{grid-column:auto}.grid{grid-template-columns:1fr}.hero{padding-top:38px}.section-head{align-items:start;flex-direction:column}.searchbar .btn{padding:10px 12px}}
@@ -84,7 +84,7 @@ footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justif
   <div class="empty" id="empty">No games match your search. Try another title or category.</div>
   <section class="admin-panel" id="adminPanel" aria-label="Admin panel">
     <div class="eyebrow">Owner tools</div><h2>Admin Panel — Add a Game</h2>
-    <p class="admin-help">Cika bayanan game, danna “Add to preview”, sannan “Download updated index.html”. Dole ne ka sake loda sabon index.html zuwa GitHub domin canjin ya bayyana ga kowa.</p>
+    <p class="admin-help">Cika bayanan game da sunaye da URLs na download guda uku, danna “Add to preview”, sannan “Download updated index.html”. Dole ne ka sake loda sabon index.html zuwa GitHub domin canjin ya bayyana ga kowa.</p>
     <form id="adminForm" class="admin-form">
       <label>Game name *<input id="gameName" required maxlength="70" placeholder="Misali: Dream League Soccer"></label>
       <label>Platform *<select id="gamePlatform"><option>Android</option><option>PC</option><option>iPhone</option><option>Web</option></select></label>
@@ -92,7 +92,12 @@ footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justif
       <label>Publisher<input id="gamePublisher" maxlength="60" placeholder="Misali: KONAMI"></label>
       <label class="wide">Image URL (optional)<input id="gameImage" type="url" placeholder="https://... hoton game"></label>
       <label class="wide">Short description *<textarea id="gameDescription" required maxlength="240" placeholder="Rubuta dan bayanin game..."></textarea></label>
-      <label class="wide">Official / authorised download link *<input id="gameLink" type="url" required placeholder="https://play.google.com/... "></label>
+      <label class="wide">Download 1 — Sunan file/APK *<input id="gameFile1" required maxlength="100" placeholder="Misali: PES 2026 APK"></label>
+      <label class="wide">Download 1 — URL *<input id="gameLink1" type="url" required placeholder="https://... "></label>
+      <label class="wide">Download 2 — Sunan file/APK<input id="gameFile2" required maxlength="100" placeholder="Misali: PES 2026 OBB"></label>
+      <label class="wide">Download 2 — URL<input id="gameLink2" type="url" required placeholder="https://... "></label>
+      <label class="wide">Download 3 — Sunan file/APK<input id="gameFile3" required maxlength="100" placeholder="Misali: PES 2026 Data File"></label>
+      <label class="wide">Download 3 — URL<input id="gameLink3" type="url" required placeholder="https://... "></label>
       <div class="wide"><label><input id="gameAuthorised" type="checkbox" required style="width:auto;margin-right:7px">Na tabbatar wannan official link ne ko ina da izinin rarraba fayil ɗin.</label></div>
     </form>
     <div class="admin-actions"><button class="btn" type="button" onclick="addGameToPreview()">Add to preview</button><button class="admin-toggle" type="button" onclick="downloadUpdatedSite()">Download updated index.html</button><button class="admin-toggle" type="button" onclick="document.getElementById('adminPanel').classList.remove('open')">Close</button></div>
@@ -101,6 +106,7 @@ footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justif
   <div class="notice"><strong>Download notice:</strong> eFootball™ links to the official Google Play listing. Other entries are sample listings until legitimate download links are added. Nazeer Games does not host or distribute copyrighted game files without permission.</div>
   <section id="about" style="padding:18px 0 4px"><div class="eyebrow">About us</div><h2>Nazeer Games</h2><p class="muted">A growing game-discovery website. We aim to help players find games and reach official or authorised download sources.</p></section>
 </main>
+<section class="detail-page" id="detailPage"><a class="admin-toggle" href="./">← Back to games</a><article class="detail-page-card"><div id="detailPageImage" class="detail-page-image">🎮</div><div class="detail-page-body"><div class="eyebrow">Game information</div><h2 id="detailPageName"></h2><div class="meta" id="detailPageMeta"></div><p id="detailPageDescription"></p><h3>Download files</h3><div id="detailPageDownloads"></div></div></article></section>
 <div class="detail-backdrop" id="gameDetail" role="dialog" aria-modal="true" aria-labelledby="detailName" onclick="if(event.target===this)closeGameDetails()">
   <article class="detail-box"><button class="detail-close" type="button" aria-label="Close" onclick="closeGameDetails()">×</button><div class="detail-cover" id="detailCover">🎮</div><div class="detail-content"><div class="eyebrow">Game details</div><h2 id="detailName"></h2><div class="meta" id="detailMeta"></div><p id="detailDescription"></p><div class="detail-actions" id="detailActions"></div></div></article>
 </div>
@@ -116,43 +122,50 @@ function filterGames(){
 }
 document.querySelectorAll('.chip').forEach(btn=>btn.addEventListener('click',()=>{document.querySelector('.chip.active').classList.remove('active');btn.classList.add('active');activeCategory=btn.dataset.cat;filterGames();}));
 document.getElementById('search').addEventListener('input',filterGames);
-// Danna hoton kowane game domin bude cikakken bayaninsa da download link.
+// Danna hoton game domin bude cikakken sabon shafi na wannan game.
 document.getElementById('gameGrid').addEventListener('click',function(event){
  const cover=event.target.closest('.cover');
  if(!cover)return;
  const card=cover.closest('.card');
- if(card)showGameDetails(card);
+ if(card){const slug=makeGameSlug(card.querySelector('h3')?.textContent||'game');window.location.href='?game='+encodeURIComponent(slug);}
 });
-function showGameDetails(card){
- const cover=card.querySelector('.cover');
- const image=cover.querySelector('img');
- const detailCover=document.getElementById('detailCover');
- detailCover.innerHTML='';
- if(image){const img=image.cloneNode();img.removeAttribute('style');detailCover.appendChild(img);}
- else {detailCover.textContent=cover.textContent.trim()||'🎮';}
- const title=card.querySelector('h3')?.textContent.trim()||'Game';
- document.getElementById('detailName').textContent=title;
- document.getElementById('detailMeta').innerHTML=card.querySelector('.meta')?.innerHTML||'';
- document.getElementById('detailDescription').textContent=card.querySelector('.desc')?.textContent.trim()||'Babu karin bayani tukuna.';
- const actions=document.getElementById('detailActions');actions.innerHTML='';
- const link=card.querySelector('a.download[href]');
- if(link){const a=document.createElement('a');a.className='detail-download';a.href=link.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Download Game ↗';actions.appendChild(a);}
- else {const note=document.createElement('span');note.className='detail-unavailable';note.textContent='Ba a saka official download link na wannan game ba tukuna.';actions.appendChild(note);}
- document.getElementById('gameDetail').classList.add('open');document.body.style.overflow='hidden';
+function makeGameSlug(name){return String(name).toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+function readDownloads(card){
+ if(card.dataset.downloads){try{return JSON.parse(card.dataset.downloads);}catch(e){}}
+ const old=card.querySelector('a.download[href]');
+ return old?[{name:'Official download',url:old.href}]:[];
 }
+function showGamePage(card){
+ document.querySelector('header').style.display='none';document.querySelector('.hero').style.display='none';document.querySelector('main').style.display='none';document.querySelector('footer').style.display='none';
+ const page=document.getElementById('detailPage');page.classList.add('open');
+ const cover=card.querySelector('.cover');const img=cover?.querySelector('img');const imageUrl=card.dataset.detailImage||img?.src;
+ const imageBox=document.getElementById('detailPageImage');imageBox.innerHTML='';
+ if(imageUrl){const image=document.createElement('img');image.src=imageUrl;image.alt=card.querySelector('h3')?.textContent||'Game';image.className='detail-page-image';imageBox.appendChild(image);}else{imageBox.textContent=cover?.textContent.trim()||'🎮';}
+ document.getElementById('detailPageName').textContent=card.querySelector('h3')?.textContent||'Game';
+ document.getElementById('detailPageMeta').innerHTML=card.querySelector('.meta')?.innerHTML||'';
+ document.getElementById('detailPageDescription').textContent=card.querySelector('.desc')?.textContent||'';
+ const list=document.getElementById('detailPageDownloads');list.innerHTML='';
+ const downloads=readDownloads(card);
+ downloads.forEach((item,index)=>{if(!item.name||!item.url)return;const row=document.createElement('div');row.className='download-item';const info=document.createElement('div');const name=document.createElement('div');name.className='download-file-name';name.textContent=item.name;const type=document.createElement('div');type.className='download-file-type';type.textContent='Download file '+(index+1);info.append(name,type);const a=document.createElement('a');a.className='detail-download';a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Download ↓';row.append(info,a);list.appendChild(row);});
+ if(!list.children.length){const note=document.createElement('p');note.className='detail-unavailable';note.textContent='Ba a saka download link ba tukuna.';list.appendChild(note);}
+ document.title=(card.querySelector('h3')?.textContent||'Game')+' — Nazeer Games';
+}
+const requestedGame=new URLSearchParams(window.location.search).get('game');
+if(requestedGame){const found=cards.find(card=>makeGameSlug(card.querySelector('h3')?.textContent||'')===requestedGame);if(found)showGamePage(found);}
 function closeGameDetails(){document.getElementById('gameDetail').classList.remove('open');document.body.style.overflow='';}
 document.addEventListener('keydown',function(event){if(event.key==='Escape')closeGameDetails();});
 function downloadInfo(name){alert('A valid official download link has not been added for '+name+' yet.');}
 function toggleAdmin(){const panel=document.getElementById('adminPanel');panel.classList.toggle('open');if(panel.classList.contains('open'))panel.scrollIntoView({behavior:'smooth'});}
 function escapeHTML(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function addGameToPreview(){
- const name=document.getElementById('gameName').value.trim(), platform=document.getElementById('gamePlatform').value, category=document.getElementById('gameCategory').value, publisher=document.getElementById('gamePublisher').value.trim(), image=document.getElementById('gameImage').value.trim(), description=document.getElementById('gameDescription').value.trim(), link=document.getElementById('gameLink').value.trim();
- if(!name||!description||!link||!document.getElementById('gameAuthorised').checked){alert('Cika dukkan wuraren da ake bukata, kuma tabbatar da izinin download.');return;}
- try{const u=new URL(link);if(!['https:','http:'].includes(u.protocol))throw new Error();if(image){const im=new URL(image);if(!['https:','http:'].includes(im.protocol))throw new Error();}}catch(e){alert('Duba download link ko image URL; dole su fara da https:// ko http://');return;}
- const card=document.createElement('article');card.className='card';card.dataset.name=(name+' '+category+' '+platform+' '+publisher).toLowerCase();card.dataset.cat=category+' '+platform;
+ const name=document.getElementById('gameName').value.trim(), platform=document.getElementById('gamePlatform').value, category=document.getElementById('gameCategory').value, publisher=document.getElementById('gamePublisher').value.trim(), image=document.getElementById('gameImage').value.trim(), description=document.getElementById('gameDescription').value.trim();
+ const downloads=[1,2,3].map(i=>({name:document.getElementById('gameFile'+i).value.trim(),url:document.getElementById('gameLink'+i).value.trim()})).filter(x=>x.name&&x.url);
+ if(!name||!description||downloads.length!==3||!document.getElementById('gameAuthorised').checked){alert('Cika sunan game, bayani, download links guda uku tare da sunayen files dinsu, sannan tabbatar da izini.');return;}
+ try{downloads.forEach(x=>{const u=new URL(x.url);if(!['https:','http:'].includes(u.protocol))throw new Error();});if(image){const im=new URL(image);if(!['https:','http:'].includes(im.protocol))throw new Error();}}catch(e){alert('Duba URL; dole ya fara da https:// ko http://');return;}
+ const card=document.createElement('article');card.className='card';card.dataset.name=(name+' '+category+' '+platform+' '+publisher).toLowerCase();card.dataset.cat=category+' '+platform;card.dataset.detailImage=image;card.dataset.downloads=JSON.stringify(downloads);
  const cover=image?'<div class="cover" style="background:#e9eaf3"><img src="'+escapeHTML(image)+'" alt="'+escapeHTML(name)+'" style="width:100%;height:145px;object-fit:cover"></div>':'<div class="cover">🎮</div>';
- card.innerHTML=cover+'<div class="card-body"><h3>'+escapeHTML(name)+'</h3><div class="meta"><span>'+escapeHTML(platform)+'</span><span>•</span><span>'+escapeHTML(category)+'</span>'+(publisher?'<span>•</span><span>'+escapeHTML(publisher)+'</span>':'')+'</div><p class="desc">'+escapeHTML(description)+'</p><div class="card-bottom"><span class="tag">'+escapeHTML(category)+'</span><a class="download" href="'+escapeHTML(link)+'" target="_blank" rel="noopener noreferrer">Download ↗</a></div></div>';
- document.getElementById('gameGrid').appendChild(card);cards.push(card);filterGames();document.getElementById('adminStatus').textContent='An saka '+name+' a preview. Ka sauke sabon index.html domin adanawa.';document.getElementById('adminForm').reset();
+ card.innerHTML=cover+'<div class="card-body"><h3>'+escapeHTML(name)+'</h3><div class="meta"><span>'+escapeHTML(platform)+'</span><span>•</span><span>'+escapeHTML(category)+'</span>'+(publisher?'<span>•</span><span>'+escapeHTML(publisher)+'</span>':'')+'</div><p class="desc">'+escapeHTML(description)+'</p><div class="card-bottom"><span class="tag">'+escapeHTML(category)+'</span><span class="download">View details ↗</span></div></div>';
+ document.getElementById('gameGrid').appendChild(card);cards.push(card);filterGames();document.getElementById('adminStatus').textContent='An saka '+name+' a preview. Danna hotonsa domin duba sabon shafin game. Sauke sabon index.html domin adanawa.';document.getElementById('adminForm').reset();
 }
 function downloadUpdatedSite(){
  const clone=document.documentElement.cloneNode(true);clone.querySelector('#adminPanel')?.classList.remove('open');clone.querySelector('#adminStatus').textContent='';clone.querySelector('#search').value='';clone.querySelectorAll('.card').forEach(c=>c.style.display='');
