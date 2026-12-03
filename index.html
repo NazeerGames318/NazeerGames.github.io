@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Nazeer Games - discover Android, PC, football, racing, action and puzzle games.">
-<meta name="google-site-verification" content="gqPEfCGKtmkmEH0pTOXzBCM76WotrEmQ0mIuBb4wEYA" />
+<meta name="google-site-verification" content="gqPEfCGKtmkmEH0pTOXzBCM76WotrEmQ0mIuBb4wEYA">
 <title>Nazeer Games — Discover Your Next Game</title>
 <style>
 :root{--bg:#f5f7fb;--surface:#fff;--ink:#172033;--muted:#68738a;--line:#e5eaf2;--brand:#5b55e7;--brand2:#827cf5;--soft:#eeedff;--shadow:0 10px 30px rgba(24,35,66,.07)}
@@ -58,7 +57,7 @@ footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justif
   <div class="hero-art" aria-label="Game controller illustration">🎮<span>YOUR NEXT ADVENTURE STARTS HERE</span></div>
 </div></section>
 <main class="wrap" id="games">
-  <div class="section-head"><div><div class="eyebrow">Game library</div><h2>Explore games</h2></div><span class="muted" id="count">7 game listings</span></div>
+  <div class="section-head"><div><div class="eyebrow">Game library</div><h2>Explore games</h2></div><span class="muted" id="count">8 game listings</span></div>
   <div class="categories" id="categories">
     <button class="chip active" data-cat="All">All Games</button><button class="chip" data-cat="Android">Android</button><button class="chip" data-cat="Football">Football</button><button class="chip" data-cat="Racing">Racing</button><button class="chip" data-cat="Action">Action</button><button class="chip" data-cat="Puzzle">Puzzle</button><button class="chip" data-cat="PC">PC</button>
   </div>
@@ -78,20 +77,20 @@ footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justif
     <article class="card" data-name="brain blocks" data-cat="Puzzle Android"><div class="cover pink">🧩</div><div class="card-body"><h3>Brain Blocks</h3><div class="meta"><span>Android</span><span>•</span><span>Puzzle</span></div><p class="desc">A sample puzzle-game listing. Add a genuine description, version and file size.</p><div class="card-bottom"><span class="tag">Puzzle</span><button class="download" onclick="downloadInfo('Brain Blocks')">Download ↗</button></div></div></article>
     <article class="card" data-name="galaxy defenders" data-cat="Action Android"><div class="cover blue">🚀</div><div class="card-body"><h3>Galaxy Defenders</h3><div class="meta"><span>Android</span><span>•</span><span>Action</span></div><p class="desc">A sample space-action listing. Link to an official source or authorised download.</p><div class="card-bottom"><span class="tag">Action</span><button class="download" onclick="downloadInfo('Galaxy Defenders')">Download ↗</button></div></div></article>
     <article class="card" data-name="pro manager" data-cat="Football PC"><div class="cover">🏆</div><div class="card-body"><h3>Pro Manager</h3><div class="meta"><span>PC</span><span>•</span><span>Football</span></div><p class="desc">A sample football-management listing. Add a verified publisher or store link.</p><div class="card-bottom"><span class="tag">Football</span><button class="download" onclick="downloadInfo('Pro Manager')">Download ↗</button></div></div></article>
-  </div>
-  <div class="empty" id="empty">No games match your search. Try another title or category.</div>
+  <article class="card" data-name="fifa 16 mode fc 2027 original football android mprogaming.com" data-cat="Football Android"><div class="cover" style="background:#e9eaf3"><img src="https://www.google.com/search?q=Fifa+16+mod+fc+207&amp;sca_esv=b0166c43e344088c&amp;tbm=isch&amp;sxsrf=AKL5yDiz-qAzpLv2tY15QWGxl3Qmo90d2g:1796306898847&amp;source=lnms&amp;sa=X&amp;ved=2ahUKEwiIq_PUtLeYAxV6wskDHTvYDBIQ_AUoAnoECAUQBg&amp;biw=360&amp;bih=680#" alt="Fifa 16 mode Fc 2027 Original" style="width:100%;height:145px;object-fit:cover"></div><div class="card-body"><h3>Fifa 16 mode Fc 2027 Original</h3><div class="meta"><span>Android</span><span>•</span><span>Football</span><span>•</span><span>Mprogaming.com</span></div><p class="desc">Download original Fifa 16 mode 2027</p><div class="card-bottom"><span class="tag">Football</span><a class="download" href="https://www.mediafire.com/file/etvqu3l9aboser7/FULL+DATA+V12+PART+1+NEW+UPDATE.zip/file?action=check" target="_blank" rel="noopener noreferrer">Download ↗</a></div></div></article></div>
+  <div class="empty" id="empty" style="display: none;">No games match your search. Try another title or category.</div>
   <section class="admin-panel" id="adminPanel" aria-label="Admin panel">
     <div class="eyebrow">Owner tools</div><h2>Admin Panel — Add a Game</h2>
     <p class="admin-help">Cika bayanan game, danna “Add to preview”, sannan “Download updated index.html”. Dole ne ka sake loda sabon index.html zuwa GitHub domin canjin ya bayyana ga kowa.</p>
     <form id="adminForm" class="admin-form">
-      <label>Game name *<input id="gameName" required maxlength="70" placeholder="Misali: Dream League Soccer"></label>
+      <label>Game name *<input id="gameName" required="" maxlength="70" placeholder="Misali: Dream League Soccer"></label>
       <label>Platform *<select id="gamePlatform"><option>Android</option><option>PC</option><option>iPhone</option><option>Web</option></select></label>
       <label>Category *<select id="gameCategory"><option>Football</option><option>Action</option><option>Racing</option><option>Puzzle</option><option>Adventure</option><option>Sports</option><option>Strategy</option><option>Other</option></select></label>
       <label>Publisher<input id="gamePublisher" maxlength="60" placeholder="Misali: KONAMI"></label>
       <label class="wide">Image URL (optional)<input id="gameImage" type="url" placeholder="https://... hoton game"></label>
-      <label class="wide">Short description *<textarea id="gameDescription" required maxlength="240" placeholder="Rubuta dan bayanin game..."></textarea></label>
-      <label class="wide">Official / authorised download link *<input id="gameLink" type="url" required placeholder="https://play.google.com/... "></label>
-      <div class="wide"><label><input id="gameAuthorised" type="checkbox" required style="width:auto;margin-right:7px">Na tabbatar wannan official link ne ko ina da izinin rarraba fayil ɗin.</label></div>
+      <label class="wide">Short description *<textarea id="gameDescription" required="" maxlength="240" placeholder="Rubuta dan bayanin game..."></textarea></label>
+      <label class="wide">Official / authorised download link *<input id="gameLink" type="url" required="" placeholder="https://play.google.com/... "></label>
+      <div class="wide"><label><input id="gameAuthorised" type="checkbox" required="" style="width:auto;margin-right:7px">Na tabbatar wannan official link ne ko ina da izinin rarraba fayil ɗin.</label></div>
     </form>
     <div class="admin-actions"><button class="btn" type="button" onclick="addGameToPreview()">Add to preview</button><button class="admin-toggle" type="button" onclick="downloadUpdatedSite()">Download updated index.html</button><button class="admin-toggle" type="button" onclick="document.getElementById('adminPanel').classList.remove('open')">Close</button></div>
     <div class="admin-status" id="adminStatus" aria-live="polite"></div>
@@ -99,7 +98,7 @@ footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justif
   <div class="notice"><strong>Download notice:</strong> eFootball™ links to the official Google Play listing. Other entries are sample listings until legitimate download links are added. Nazeer Games does not host or distribute copyrighted game files without permission.</div>
   <section id="about" style="padding:18px 0 4px"><div class="eyebrow">About us</div><h2>Nazeer Games</h2><p class="muted">A growing game-discovery website. We aim to help players find games and reach official or authorised download sources.</p></section>
 </main>
-<footer><div class="wrap foot"><div><strong>🎮 Nazeer Games</strong><br><small>Discover games. Play responsibly.</small><br><button class="admin-toggle" type="button" onclick="toggleAdmin()" style="margin-top:12px">Open Admin Panel</button></div><small>© <span id="year"></span> Nazeer Games. All rights reserved.</small></div></footer>
+<footer><div class="wrap foot"><div><strong>🎮 Nazeer Games</strong><br><small>Discover games. Play responsibly.</small><br><button class="admin-toggle" type="button" onclick="toggleAdmin()" style="margin-top:12px">Open Admin Panel</button></div><small>© <span id="year">2026</span> Nazeer Games. All rights reserved.</small></div></footer>
 <script>
 let activeCategory='All';
 const cards=[...document.querySelectorAll('.card')];
