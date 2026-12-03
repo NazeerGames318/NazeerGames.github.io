@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en"><head>
+<html lang="en">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Nazeer Games - discover Android, PC, football, racing, action and puzzle games.">
-<meta name="google-site-verification" content="gqPEfCGKtmkmEH0pTOXzBCM76WotrEmQ0mIuBb4wEYA">
+<meta name="google-site-verification" content="gqPEfCGKtmkmEH0pTOXzBCM76WotrEmQ0mIuBb4wEYA" />
 <title>Nazeer Games — Discover Your Next Game</title>
 <style>
 :root{--bg:#f5f7fb;--surface:#fff;--ink:#172033;--muted:#68738a;--line:#e5eaf2;--brand:#5b55e7;--brand2:#827cf5;--soft:#eeedff;--shadow:0 10px 30px rgba(24,35,66,.07)}
@@ -38,6 +39,8 @@ h2{font-size:25px;letter-spacing:-.7px;margin:0}.muted{color:var(--muted)}
 .download{background:#f0efff;color:var(--brand);padding:9px 12px;border-radius:9px;font-weight:800;font-size:13px;border:0;cursor:pointer}.download:hover{background:#e2e0ff}
 .admin-panel{display:none;margin:28px 0;padding:20px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.admin-panel.open{display:block}.admin-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.admin-form label{display:block;font-size:13px;font-weight:700;color:var(--muted)}.admin-form input,.admin-form textarea,.admin-form select{width:100%;margin-top:5px;padding:11px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}.admin-form textarea{min-height:82px;resize:vertical}.admin-form .wide{grid-column:1/-1}.admin-help{font-size:13px;color:var(--muted);margin:8px 0 15px}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.admin-status{font-size:13px;margin-top:12px;color:#147a55}.admin-toggle{background:#fff;color:var(--brand);border:1px solid #d8d5ff;border-radius:11px;padding:10px 13px;font-weight:750;cursor:pointer}.notice{margin:26px 0;padding:16px 18px;border:1px solid #e5defd;background:#faf9ff;border-radius:14px;color:#5d5878;font-size:13px}
 .empty{display:none;padding:35px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:16px}
+.cover{cursor:pointer}.cover:focus{outline:3px solid var(--brand);outline-offset:-3px}
+.detail-backdrop{display:none;position:fixed;inset:0;background:rgba(12,18,35,.72);z-index:30;padding:18px;overflow:auto;align-items:center;justify-content:center}.detail-backdrop.open{display:flex}.detail-box{position:relative;background:#fff;width:min(100%,650px);border-radius:20px;overflow:hidden;box-shadow:0 20px 70px rgba(0,0,0,.25)}.detail-cover{height:260px;background:#ecebff;display:grid;place-items:center;color:#625be8;font-size:76px}.detail-cover img{width:100%;height:100%;object-fit:cover}.detail-content{padding:22px}.detail-content h2{margin:5px 0 8px}.detail-content p{color:var(--muted)}.detail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.detail-close{position:absolute;right:12px;top:12px;border:0;border-radius:50%;width:40px;height:40px;background:#fff;color:#172033;font-size:24px;cursor:pointer;box-shadow:0 2px 12px #0002}.detail-download{display:inline-block;background:var(--brand);color:#fff;padding:12px 18px;border-radius:11px;font-weight:800}.detail-unavailable{color:#9a4b25;font-size:13px}
 footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#aeb7cf}
 @media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:150px;font-size:55px}.grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
 @media(max-width:520px){.admin-form{grid-template-columns:1fr}.admin-form .wide{grid-column:auto}.grid{grid-template-columns:1fr}.hero{padding-top:38px}.section-head{align-items:start;flex-direction:column}.searchbar .btn{padding:10px 12px}}
@@ -57,7 +60,7 @@ footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justif
   <div class="hero-art" aria-label="Game controller illustration">🎮<span>YOUR NEXT ADVENTURE STARTS HERE</span></div>
 </div></section>
 <main class="wrap" id="games">
-  <div class="section-head"><div><div class="eyebrow">Game library</div><h2>Explore games</h2></div><span class="muted" id="count">8 game listings</span></div>
+  <div class="section-head"><div><div class="eyebrow">Game library</div><h2>Explore games</h2></div><span class="muted" id="count">7 game listings</span></div>
   <div class="categories" id="categories">
     <button class="chip active" data-cat="All">All Games</button><button class="chip" data-cat="Android">Android</button><button class="chip" data-cat="Football">Football</button><button class="chip" data-cat="Racing">Racing</button><button class="chip" data-cat="Action">Action</button><button class="chip" data-cat="Puzzle">Puzzle</button><button class="chip" data-cat="PC">PC</button>
   </div>
@@ -77,20 +80,20 @@ footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justif
     <article class="card" data-name="brain blocks" data-cat="Puzzle Android"><div class="cover pink">🧩</div><div class="card-body"><h3>Brain Blocks</h3><div class="meta"><span>Android</span><span>•</span><span>Puzzle</span></div><p class="desc">A sample puzzle-game listing. Add a genuine description, version and file size.</p><div class="card-bottom"><span class="tag">Puzzle</span><button class="download" onclick="downloadInfo('Brain Blocks')">Download ↗</button></div></div></article>
     <article class="card" data-name="galaxy defenders" data-cat="Action Android"><div class="cover blue">🚀</div><div class="card-body"><h3>Galaxy Defenders</h3><div class="meta"><span>Android</span><span>•</span><span>Action</span></div><p class="desc">A sample space-action listing. Link to an official source or authorised download.</p><div class="card-bottom"><span class="tag">Action</span><button class="download" onclick="downloadInfo('Galaxy Defenders')">Download ↗</button></div></div></article>
     <article class="card" data-name="pro manager" data-cat="Football PC"><div class="cover">🏆</div><div class="card-body"><h3>Pro Manager</h3><div class="meta"><span>PC</span><span>•</span><span>Football</span></div><p class="desc">A sample football-management listing. Add a verified publisher or store link.</p><div class="card-bottom"><span class="tag">Football</span><button class="download" onclick="downloadInfo('Pro Manager')">Download ↗</button></div></div></article>
-  <article class="card" data-name="fifa 16 mode fc 2027 original football android mprogaming.com" data-cat="Football Android"><div class="cover" style="background:#e9eaf3"><img src="https://www.google.com/search?q=Fifa+16+mod+fc+207&amp;sca_esv=b0166c43e344088c&amp;tbm=isch&amp;sxsrf=AKL5yDiz-qAzpLv2tY15QWGxl3Qmo90d2g:1796306898847&amp;source=lnms&amp;sa=X&amp;ved=2ahUKEwiIq_PUtLeYAxV6wskDHTvYDBIQ_AUoAnoECAUQBg&amp;biw=360&amp;bih=680#" alt="Fifa 16 mode Fc 2027 Original" style="width:100%;height:145px;object-fit:cover"></div><div class="card-body"><h3>Fifa 16 mode Fc 2027 Original</h3><div class="meta"><span>Android</span><span>•</span><span>Football</span><span>•</span><span>Mprogaming.com</span></div><p class="desc">Download original Fifa 16 mode 2027</p><div class="card-bottom"><span class="tag">Football</span><a class="download" href="https://www.mediafire.com/file/etvqu3l9aboser7/FULL+DATA+V12+PART+1+NEW+UPDATE.zip/file?action=check" target="_blank" rel="noopener noreferrer">Download ↗</a></div></div></article></div>
-  <div class="empty" id="empty" style="display: none;">No games match your search. Try another title or category.</div>
+  </div>
+  <div class="empty" id="empty">No games match your search. Try another title or category.</div>
   <section class="admin-panel" id="adminPanel" aria-label="Admin panel">
     <div class="eyebrow">Owner tools</div><h2>Admin Panel — Add a Game</h2>
     <p class="admin-help">Cika bayanan game, danna “Add to preview”, sannan “Download updated index.html”. Dole ne ka sake loda sabon index.html zuwa GitHub domin canjin ya bayyana ga kowa.</p>
     <form id="adminForm" class="admin-form">
-      <label>Game name *<input id="gameName" required="" maxlength="70" placeholder="Misali: Dream League Soccer"></label>
+      <label>Game name *<input id="gameName" required maxlength="70" placeholder="Misali: Dream League Soccer"></label>
       <label>Platform *<select id="gamePlatform"><option>Android</option><option>PC</option><option>iPhone</option><option>Web</option></select></label>
       <label>Category *<select id="gameCategory"><option>Football</option><option>Action</option><option>Racing</option><option>Puzzle</option><option>Adventure</option><option>Sports</option><option>Strategy</option><option>Other</option></select></label>
       <label>Publisher<input id="gamePublisher" maxlength="60" placeholder="Misali: KONAMI"></label>
       <label class="wide">Image URL (optional)<input id="gameImage" type="url" placeholder="https://... hoton game"></label>
-      <label class="wide">Short description *<textarea id="gameDescription" required="" maxlength="240" placeholder="Rubuta dan bayanin game..."></textarea></label>
-      <label class="wide">Official / authorised download link *<input id="gameLink" type="url" required="" placeholder="https://play.google.com/... "></label>
-      <div class="wide"><label><input id="gameAuthorised" type="checkbox" required="" style="width:auto;margin-right:7px">Na tabbatar wannan official link ne ko ina da izinin rarraba fayil ɗin.</label></div>
+      <label class="wide">Short description *<textarea id="gameDescription" required maxlength="240" placeholder="Rubuta dan bayanin game..."></textarea></label>
+      <label class="wide">Official / authorised download link *<input id="gameLink" type="url" required placeholder="https://play.google.com/... "></label>
+      <div class="wide"><label><input id="gameAuthorised" type="checkbox" required style="width:auto;margin-right:7px">Na tabbatar wannan official link ne ko ina da izinin rarraba fayil ɗin.</label></div>
     </form>
     <div class="admin-actions"><button class="btn" type="button" onclick="addGameToPreview()">Add to preview</button><button class="admin-toggle" type="button" onclick="downloadUpdatedSite()">Download updated index.html</button><button class="admin-toggle" type="button" onclick="document.getElementById('adminPanel').classList.remove('open')">Close</button></div>
     <div class="admin-status" id="adminStatus" aria-live="polite"></div>
@@ -98,7 +101,10 @@ footer{background:#171d31;color:#dce1f1;padding:35px 0}.foot{display:flex;justif
   <div class="notice"><strong>Download notice:</strong> eFootball™ links to the official Google Play listing. Other entries are sample listings until legitimate download links are added. Nazeer Games does not host or distribute copyrighted game files without permission.</div>
   <section id="about" style="padding:18px 0 4px"><div class="eyebrow">About us</div><h2>Nazeer Games</h2><p class="muted">A growing game-discovery website. We aim to help players find games and reach official or authorised download sources.</p></section>
 </main>
-<footer><div class="wrap foot"><div><strong>🎮 Nazeer Games</strong><br><small>Discover games. Play responsibly.</small><br><button class="admin-toggle" type="button" onclick="toggleAdmin()" style="margin-top:12px">Open Admin Panel</button></div><small>© <span id="year">2026</span> Nazeer Games. All rights reserved.</small></div></footer>
+<div class="detail-backdrop" id="gameDetail" role="dialog" aria-modal="true" aria-labelledby="detailName" onclick="if(event.target===this)closeGameDetails()">
+  <article class="detail-box"><button class="detail-close" type="button" aria-label="Close" onclick="closeGameDetails()">×</button><div class="detail-cover" id="detailCover">🎮</div><div class="detail-content"><div class="eyebrow">Game details</div><h2 id="detailName"></h2><div class="meta" id="detailMeta"></div><p id="detailDescription"></p><div class="detail-actions" id="detailActions"></div></div></article>
+</div>
+<footer><div class="wrap foot"><div><strong>🎮 Nazeer Games</strong><br><small>Discover games. Play responsibly.</small><br><button class="admin-toggle" type="button" onclick="toggleAdmin()" style="margin-top:12px">Open Admin Panel</button></div><small>© <span id="year"></span> Nazeer Games. All rights reserved.</small></div></footer>
 <script>
 let activeCategory='All';
 const cards=[...document.querySelectorAll('.card')];
@@ -110,6 +116,32 @@ function filterGames(){
 }
 document.querySelectorAll('.chip').forEach(btn=>btn.addEventListener('click',()=>{document.querySelector('.chip.active').classList.remove('active');btn.classList.add('active');activeCategory=btn.dataset.cat;filterGames();}));
 document.getElementById('search').addEventListener('input',filterGames);
+// Danna hoton kowane game domin bude cikakken bayaninsa da download link.
+document.getElementById('gameGrid').addEventListener('click',function(event){
+ const cover=event.target.closest('.cover');
+ if(!cover)return;
+ const card=cover.closest('.card');
+ if(card)showGameDetails(card);
+});
+function showGameDetails(card){
+ const cover=card.querySelector('.cover');
+ const image=cover.querySelector('img');
+ const detailCover=document.getElementById('detailCover');
+ detailCover.innerHTML='';
+ if(image){const img=image.cloneNode();img.removeAttribute('style');detailCover.appendChild(img);}
+ else {detailCover.textContent=cover.textContent.trim()||'🎮';}
+ const title=card.querySelector('h3')?.textContent.trim()||'Game';
+ document.getElementById('detailName').textContent=title;
+ document.getElementById('detailMeta').innerHTML=card.querySelector('.meta')?.innerHTML||'';
+ document.getElementById('detailDescription').textContent=card.querySelector('.desc')?.textContent.trim()||'Babu karin bayani tukuna.';
+ const actions=document.getElementById('detailActions');actions.innerHTML='';
+ const link=card.querySelector('a.download[href]');
+ if(link){const a=document.createElement('a');a.className='detail-download';a.href=link.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Download Game ↗';actions.appendChild(a);}
+ else {const note=document.createElement('span');note.className='detail-unavailable';note.textContent='Ba a saka official download link na wannan game ba tukuna.';actions.appendChild(note);}
+ document.getElementById('gameDetail').classList.add('open');document.body.style.overflow='hidden';
+}
+function closeGameDetails(){document.getElementById('gameDetail').classList.remove('open');document.body.style.overflow='';}
+document.addEventListener('keydown',function(event){if(event.key==='Escape')closeGameDetails();});
 function downloadInfo(name){alert('A valid official download link has not been added for '+name+' yet.');}
 function toggleAdmin(){const panel=document.getElementById('adminPanel');panel.classList.toggle('open');if(panel.classList.contains('open'))panel.scrollIntoView({behavior:'smooth'});}
 function escapeHTML(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
